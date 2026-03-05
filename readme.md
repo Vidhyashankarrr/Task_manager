@@ -49,7 +49,7 @@ backend - https://task-manager-7is6.vercel.app/
 
 1️⃣ Clone the Repository
 
-git clone https://github.com/Shabnapm99/Task-Manager
+git clone https://github.com/Vidhyashankarrr/Task_manager.git
 cd Task-Manager
 
 2️⃣ Install Dependencies
@@ -138,6 +138,5 @@ PORT=4000
 - client
 - Add the following environment variable:
 
-VITE_API_URL=https://your-backend-name.vercel.app/api
-
+VITE_API_URL=https://task-manager-7is6.vercel.app/api
 - Click Deploy
